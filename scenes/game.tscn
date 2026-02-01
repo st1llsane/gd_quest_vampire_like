@@ -7,7 +7,11 @@
 [node name="Game" type="Node2D" unique_id=2095085207]
 y_sort_enabled = true
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=577878483]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=350246868]
+layer = -99
+follow_viewport_enabled = true
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=577878483]
 offset_right = 1926.0
 offset_bottom = 1091.0
 

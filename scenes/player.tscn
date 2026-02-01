@@ -2,11 +2,13 @@
 
 [ext_resource type="PackedScene" uid="uid://pbmyh1qru7p" path="res://characters/happy_boo/happy_boo.tscn" id="1_4flbx"]
 [ext_resource type="Script" uid="uid://2k22bisgnvcq" path="res://scenes/Player.cs" id="1_onrkg"]
+[ext_resource type="PackedScene" uid="uid://r3fch45dg1ru" path="res://scenes/pistol.tscn" id="3_qhqgy"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4flbx"]
 radius = 31.06445
 
 [node name="Player" type="CharacterBody2D" unique_id=952619059]
+collision_mask = 7
 script = ExtResource("1_onrkg")
 metadata/_edit_group_ = true
 
@@ -16,3 +18,8 @@ unique_name_in_owner = true
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=95819678]
 position = Vector2(0, -20)
 shape = SubResource("CircleShape2D_4flbx")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=628611478]
+
+[node name="Pistol" parent="." unique_id=499842534 instance=ExtResource("3_qhqgy")]
+position = Vector2(0, -24)

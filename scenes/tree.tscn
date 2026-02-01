@@ -7,12 +7,14 @@
 radius = 17.029387
 
 [node name="Tree" type="StaticBody2D" unique_id=764297419]
+collision_layer = 4
+collision_mask = 3
 metadata/_edit_group_ = true
 
 [node name="GroundShadow" type="Sprite2D" parent="." unique_id=536534120]
 modulate = Color(0.7741916, 0.8161111, 0.7828285, 1)
 position = Vector2(-1, 2.9999924)
-scale = Vector2(0.65384567, 0.6538458)
+scale = Vector2(0.7307694, 0.7307696)
 texture = ExtResource("1_vplca")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1679861896]

@@ -10,3 +10,7 @@ res://characters/slime/slime.tscn
 res://characters/slime/Slime.cs
 res://scenes/enemy.tscn
 res://scenes/Enemy.cs
+res://scenes/pistol.tscn
+res://scenes/Pistol.cs
+res://scenes/bullet.tscn
+res://scenes/Bullet.cs
