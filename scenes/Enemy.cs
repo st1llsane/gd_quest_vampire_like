@@ -1,6 +1,6 @@
 using Godot;
 
-public partial class Enemy : CharacterBody2D
+public partial class Enemy : CharacterBody2D, Damagable
 {
   [Export]
   private int _speed = 300;
@@ -18,5 +18,10 @@ public partial class Enemy : CharacterBody2D
     Velocity = direction * _speed;
 
     MoveAndSlide();
+  }
+
+  public void TakeDamage()
+  {
+    GD.Print("Enemy took damage damage");
   }
 }

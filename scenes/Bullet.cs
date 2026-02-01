@@ -1,6 +1,6 @@
 using Godot;
 
-public partial class Bullet : Area2D
+public partial class Bullet : Area2D, Projectile
 {
   private const int _SPEED = 900;
   private const int _RANGE = 1200;
@@ -20,8 +20,28 @@ public partial class Bullet : Area2D
     }
   }
 
+  private void _OnBodyEntered(Node2D body)
+  {
+    _Destroy();
+
+    if (body is Damagable)
+    {
+      (body as Damagable).TakeDamage();
+    }
+  }
+
   private void _Destroy()
   {
     QueueFree();
+  }
+
+  public void Create()
+  {
+
+  }
+
+  public void Shoot()
+  {
+    GD.Print("Shoot");
   }
 }

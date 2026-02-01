@@ -1,6 +1,6 @@
 using Godot;
 
-public partial class Player : CharacterBody2D
+public partial class Player : CharacterBody2D, Damagable
 {
   [Export]
   private int _speed = 600;
@@ -30,5 +30,10 @@ public partial class Player : CharacterBody2D
     }
 
     _boo.PlayIdleAnimation();
+  }
+
+  public void TakeDamage()
+  {
+    GD.Print("Player took damage damage");
   }
 }
