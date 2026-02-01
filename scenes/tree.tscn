@@ -11,13 +11,13 @@ metadata/_edit_group_ = true
 
 [node name="GroundShadow" type="Sprite2D" parent="." unique_id=536534120]
 modulate = Color(0.7741916, 0.8161111, 0.7828285, 1)
-position = Vector2(2.9802322e-08, 65.99999)
+position = Vector2(-1, 2.9999924)
 scale = Vector2(0.65384567, 0.6538458)
 texture = ExtResource("1_vplca")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1679861896]
+position = Vector2(-1, -63)
 texture = ExtResource("1_avsvi")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=930287611]
-position = Vector2(1, 63)
 shape = SubResource("CircleShape2D_vplca")

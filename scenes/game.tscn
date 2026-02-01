@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://c1sx7bic4uhdj" path="res://scenes/player.tscn" id="1_uwrxv"]
 [ext_resource type="PackedScene" uid="uid://cd8sor4683qdp" path="res://scenes/tree.tscn" id="2_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://isltkyfrvttg" path="res://scenes/enemy.tscn" id="3_lnu2h"]
 
 [node name="Game" type="Node2D" unique_id=2095085207]
 y_sort_enabled = true
@@ -33,3 +34,17 @@ position = Vector2(345, 543)
 
 [node name="Tree5" parent="Trees" unique_id=1891985141 instance=ExtResource("2_yqjtg")]
 position = Vector2(418, 101)
+
+[node name="Enemies" type="Node2D" parent="." unique_id=263336892]
+
+[node name="Enemy" parent="Enemies" unique_id=2007247295 instance=ExtResource("3_lnu2h")]
+position = Vector2(538, 381)
+
+[node name="Enemy2" parent="Enemies" unique_id=312111890 instance=ExtResource("3_lnu2h")]
+position = Vector2(1347, 629)
+
+[node name="Enemy3" parent="Enemies" unique_id=1236969640 instance=ExtResource("3_lnu2h")]
+position = Vector2(589, 653)
+
+[node name="Enemy4" parent="Enemies" unique_id=438781767 instance=ExtResource("3_lnu2h")]
+position = Vector2(1002, 254)
