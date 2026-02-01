@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cw33niy8lnvrr"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cljne"]
+bg_color = Color(0, 0, 0, 0.5294118)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qn8co"]
+bg_color = Color(0.6403424, 0.91471785, 0.489758, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[node name="HPBar" type="ProgressBar" unique_id=1505621162]
+offset_right = 160.0
+offset_bottom = 18.0
+theme_override_styles/background = SubResource("StyleBoxFlat_cljne")
+theme_override_styles/fill = SubResource("StyleBoxFlat_qn8co")
+value = 60.0
+show_percentage = false

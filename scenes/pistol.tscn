@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cswb5do8rrj7q" path="res://pistol/pistol.png" id="1_igbvm"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_buff3"]
-radius = 56.040485
+radius = 67.0
 
 [node name="Pistol" type="Area2D" unique_id=499842534]
 collision_layer = 0
@@ -28,7 +28,7 @@ position = Vector2(28, -11)
 
 [node name="ShootTimer" type="Timer" parent="." unique_id=1916490774]
 unique_name_in_owner = true
-wait_time = 0.25
+wait_time = 0.3
 autostart = true
 
 [connection signal="timeout" from="ShootTimer" to="." method="_Shoot"]

@@ -1,10 +1,11 @@
+ProgressBar
+CanvasLayer
+CollisionShape2D
+Area2D
 Timer
 ResourcePreloader
 Sprite2D
-CollisionShape2D
-Area2D
 Marker2D
-CanvasLayer
 Camera2D
 Node2D
 CharacterBody2D

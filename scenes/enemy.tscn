@@ -13,6 +13,7 @@ script = ExtResource("1_md0e3")
 metadata/_edit_group_ = true
 
 [node name="Slime" parent="." unique_id=255385507 instance=ExtResource("1_7p1mj")]
+unique_name_in_owner = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=438865653]
 position = Vector2(0, -31)
