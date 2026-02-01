@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cd8sor4683qdp"]
+
+[ext_resource type="Texture2D" uid="uid://caqfk2xng5v5u" path="res://trees/pine_tree.png" id="1_avsvi"]
+[ext_resource type="Texture2D" uid="uid://b7rhtttevhxtj" path="res://characters/ground_shadow.png" id="1_vplca"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vplca"]
+radius = 17.029387
+
+[node name="Tree" type="StaticBody2D" unique_id=764297419]
+metadata/_edit_group_ = true
+
+[node name="GroundShadow" type="Sprite2D" parent="." unique_id=536534120]
+modulate = Color(0.7741916, 0.8161111, 0.7828285, 1)
+position = Vector2(2.9802322e-08, 65.99999)
+scale = Vector2(0.65384567, 0.6538458)
+texture = ExtResource("1_vplca")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1679861896]
+texture = ExtResource("1_avsvi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=930287611]
+position = Vector2(1, 63)
+shape = SubResource("CircleShape2D_vplca")

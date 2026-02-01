@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://17vmtxrkysi7"]
+
+[ext_resource type="PackedScene" uid="uid://c1sx7bic4uhdj" path="res://scenes/player.tscn" id="1_uwrxv"]
+[ext_resource type="PackedScene" uid="uid://cd8sor4683qdp" path="res://scenes/tree.tscn" id="2_yqjtg"]
+
+[node name="Game" type="Node2D" unique_id=2095085207]
+y_sort_enabled = true
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=577878483]
+offset_right = 1926.0
+offset_bottom = 1091.0
+
+[node name="Player" parent="." unique_id=952619059 instance=ExtResource("1_uwrxv")]
+position = Vector2(946, 487)
+
+[node name="Trees" type="Node2D" parent="." unique_id=1234248274]
+y_sort_enabled = true
+
+[node name="Tree" parent="Trees" unique_id=764297419 instance=ExtResource("2_yqjtg")]
+position = Vector2(1656, 744)
+
+[node name="Tree6" parent="Trees" unique_id=1450323364 instance=ExtResource("2_yqjtg")]
+position = Vector2(1481, 362)
+
+[node name="Tree2" parent="Trees" unique_id=1088619983 instance=ExtResource("2_yqjtg")]
+position = Vector2(1023, 151)
+
+[node name="Tree3" parent="Trees" unique_id=1780825742 instance=ExtResource("2_yqjtg")]
+position = Vector2(913, 800)
+
+[node name="Tree4" parent="Trees" unique_id=722633367 instance=ExtResource("2_yqjtg")]
+position = Vector2(345, 543)
+
+[node name="Tree5" parent="Trees" unique_id=1891985141 instance=ExtResource("2_yqjtg")]
+position = Vector2(418, 101)

@@ -1,0 +1,8 @@
+res://player.tscn
+res://Player.cs
+res://scenes/Player.cs
+res://characters/happy_boo/HappyBoo.cs
+res://scenes/player.tscn
+res://characters/happy_boo/happy_boo.tscn
+res://scenes/game.tscn
+res://scenes/tree.tscn

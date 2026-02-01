@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "Kc/aOJcBNOs=",
+  "success": true,
+  "projectFilePath": "/Users/st1llsane/godot_projects/vampire_survivor_style_game/Getting started with Godot 4.csproj",
+  "expectedPackageFiles": [
+    "/Users/st1llsane/.nuget/packages/godot.sourcegenerators/4.6.0/godot.sourcegenerators.4.6.0.nupkg.sha512",
+    "/Users/st1llsane/.nuget/packages/godotsharp/4.6.0/godotsharp.4.6.0.nupkg.sha512",
+    "/Users/st1llsane/.nuget/packages/godotsharpeditor/4.6.0/godotsharpeditor.4.6.0.nupkg.sha512",
+    "/Users/st1llsane/.nuget/packages/microsoft.netcore.app.ref/8.0.23/microsoft.netcore.app.ref.8.0.23.nupkg.sha512",
+    "/Users/st1llsane/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.23/microsoft.aspnetcore.app.ref.8.0.23.nupkg.sha512"
+  ],
+  "logs": []
+}

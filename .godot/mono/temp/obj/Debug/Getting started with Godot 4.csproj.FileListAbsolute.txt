@@ -1,0 +1,17 @@
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/bin/Debug/Getting started with Godot 4.deps.json
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/bin/Debug/Getting started with Godot 4.runtimeconfig.json
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/bin/Debug/Getting started with Godot 4.dll
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/bin/Debug/Getting started with Godot 4.pdb
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/bin/Debug/GodotSharp.dll
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/bin/Debug/GodotSharpEditor.dll
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/obj/Debug/Getting started with Godot 4.csproj.AssemblyReference.cache
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/obj/Debug/Getting started with Godot 4.GeneratedMSBuildEditorConfig.editorconfig
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/obj/Debug/Getting started with Godot 4.AssemblyInfoInputs.cache
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/obj/Debug/Getting started with Godot 4.AssemblyInfo.cs
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/obj/Debug/Getting started with Godot 4.csproj.CoreCompileInputs.cache
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/obj/Debug/Getting .B851D4ED.Up2Date
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/obj/Debug/Getting started with Godot 4.dll
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/obj/Debug/refint/Getting started with Godot 4.dll
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/obj/Debug/Getting started with Godot 4.pdb
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/obj/Debug/Getting started with Godot 4.genruntimeconfig.cache
+/Users/st1llsane/godot_projects/vampire_survivor_style_game/.godot/mono/temp/obj/Debug/ref/Getting started with Godot 4.dll
