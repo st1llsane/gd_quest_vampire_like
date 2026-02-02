@@ -1,5 +1,5 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1769963611
+::res://::1770053593
 default_bus_layout.tres::AudioBusLayout::6564268947468103023::1740512783::0::1::::<><><>0<>0<><>::
 icon.png::CompressedTexture2D::621515402784007901::1740512783::1769868497::1::::<><><>0<>0<>9abb19ea0558a1cdbc964e3be332977d<>res://.godot/imported/icon.png-487276ed1e3a0c39cad0279d744ee560.ctex::
 ::res://characters/::1769868497
@@ -32,16 +32,16 @@ impact.tscn::PackedScene::706737085132625066::1745235423::0::1::::<><><>0<>0<><>
 muzzle_flash.gd::GDScript::2184711477186327130::1740512783::0::1::::<>Node2D<><>0<>0<><>::
 muzzle_flash.png::CompressedTexture2D::3592944556550980239::1740512783::1769868497::1::::<><><>0<>0<>d995f352a7d07e7705e830566b0eb185<>res://.godot/imported/muzzle_flash.png-752b19c1a1a60c24eac6f205d487f2ea.ctex::
 muzzle_flash.tscn::PackedScene::6601472980654318439::1745235423::0::1::::<><><>0<>0<><>::uid://6ej4465c3oxu::::res://pistol/muzzle_flash/muzzle_flash.gd<>uid://brgpjilf7s2ul::::res://pistol/muzzle_flash/muzzle_flash.png
-::res://scenes/::1769961265
+::res://scenes/::1769967964
 Bullet.cs::CSharpScript::226772605502988678::1769950309::0::1::::<>Area2D<><>0<>0<><>::
 bullet.tscn::PackedScene::6377049242919039027::1769954519::0::1::::<><><>0<>0<><>::uid://dftkbqwsfd68r::::res://pistol/projectile.png<>uid://dh3585x2cdcw::::res://scenes/Bullet.cs
 Enemy.cs::CSharpScript::3904678095638622793::1769958491::0::1::::<>CharacterBody2D<><>0<>0<><>::
 enemy.tscn::PackedScene::599371928241509424::1769955284::0::1::::<><><>0<>0<><>::uid://ogik4s70pgwl::::res://characters/slime/slime.tscn<>uid://bvvpqijwu7fsr::::res://scenes/Enemy.cs
-game.tscn::PackedScene::1892267543354593592::1769941023::0::1::::<><><>0<>0<><>::uid://c1sx7bic4uhdj::::res://scenes/player.tscn<>uid://cd8sor4683qdp::::res://scenes/tree.tscn<>uid://isltkyfrvttg::::res://scenes/enemy.tscn
+game.tscn::PackedScene::1892267543354593592::1769967964::0::1::::<><><>0<>0<><>::uid://c1sx7bic4uhdj::::res://scenes/player.tscn<>uid://cd8sor4683qdp::::res://scenes/tree.tscn<>uid://isltkyfrvttg::::res://scenes/enemy.tscn
 Pistol.cs::CSharpScript::7531773597693079267::1769954595::0::1::::<>Area2D<><>0<>0<><>::
-pistol.tscn::PackedScene::1251320489341983646::1769956887::0::1::::<><><>0<>0<><>::uid://dfkphfvij1ie2::::res://scenes/Pistol.cs<>uid://cswb5do8rrj7q::::res://pistol/pistol.png
-Player.cs::CSharpScript::1917430196715775280::1769963279::0::1::::<>CharacterBody2D<><>0<>0<><>::
-player.tscn::PackedScene::6636363802798909755::1769961265::0::1::::<><><>0<>0<><>::uid://pbmyh1qru7p::::res://characters/happy_boo/happy_boo.tscn<>uid://2k22bisgnvcq::::res://scenes/Player.cs<>uid://r3fch45dg1ru::::res://scenes/pistol.tscn
+pistol.tscn::PackedScene::1251320489341983646::1769967544::0::1::::<><><>0<>0<><>::uid://dfkphfvij1ie2::::res://scenes/Pistol.cs<>uid://cswb5do8rrj7q::::res://pistol/pistol.png
+Player.cs::CSharpScript::1917430196715775280::1769967606::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player.tscn::PackedScene::6636363802798909755::1769967544::0::1::::<><><>0<>0<><>::uid://pbmyh1qru7p::::res://characters/happy_boo/happy_boo.tscn<>uid://2k22bisgnvcq::::res://scenes/Player.cs<>uid://r3fch45dg1ru::::res://scenes/pistol.tscn<>uid://cw33niy8lnvrr::::res://UI/hp_bar.tscn
 tree.tscn::PackedScene::5052651210318733637::1769942625::0::1::::<><><>0<>0<><>::uid://caqfk2xng5v5u::::res://trees/pine_tree.png<>uid://b7rhtttevhxtj::::res://characters/ground_shadow.png
 ::res://shared/::1769949716
 Damagable.cs::CSharpScript::5319435588535265067::1769958493::0::1::::<><><>0<>0<><>::
@@ -53,3 +53,5 @@ smoke_explosion.gdshader::Shader::5424624029383165850::1740512783::0::1::::<><><
 smoke_explosion.tscn::PackedScene::7675803860678853612::1745235423::0::1::::<><><>0<>0<><>::uid://cjjy1aucj6gji::::res://smoke_explosion/smoke_explosion.gdshader<>uid://bmcptrd1f7ok::::res://smoke_explosion/smoke_explosion.gd
 ::res://trees/::1769868497
 pine_tree.png::CompressedTexture2D::4806194308614878228::1740512783::1769868497::1::::<><><>0<>0<>2f38e71d9843eb1b6415fede42db2ddf<>res://.godot/imported/pine_tree.png-d61929395d8fbd7dd9882891dc69101d.ctex::
+::res://UI/::1769967749
+hp_bar.tscn::PackedScene::6376522254431524575::1769967749::0::1::::<><><>0<>0<><>::

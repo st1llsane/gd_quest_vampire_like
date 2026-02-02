@@ -1,9 +1,0 @@
-res://scenes/Bullet.cs
-res://scenes/Enemy.cs
-res://characters/slime/Slime.cs
-res://scenes/Pistol.cs
-res://scenes/Player.cs
-res://characters/happy_boo/HappyBoo.cs
-res://scenes/player.tscn
-res://scenes/pistol.tscn
-res://UI/hp_bar.tscn
